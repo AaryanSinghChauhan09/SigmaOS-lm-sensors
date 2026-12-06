@@ -10,6 +10,7 @@
 #   sigmaos-sensors fans     Fan speeds
 #   sigmaos-sensors volt     Voltages
 #   sigmaos-sensors chip NAME  One chip's full output
+#   sigmaos-sensors --json       Raw sensors -j JSON dump
 #   -h, --help               Show this help
 #
 # Exit code: 0 ok, 1 usage, 2 lm-sensors missing.
@@ -28,6 +29,7 @@ Usage: $PROG [command] [chip]
   fans          Fan speeds
   volt          Voltages
   chip NAME     Full sensors output for one chip
+  --json         sensors -j JSON dump
   -h, --help    Show this help
 EOF
 }
@@ -38,6 +40,8 @@ have_sensors() {
 }
 
 cmd_all() { have_sensors || return 2; "$SENSORS"; }
+
+cmd_json() { have_sensors || return 2; "$SENSORS" -j; }
 
 cmd_temp() {
     have_sensors || return 2
@@ -63,6 +67,7 @@ cmd_chip() {
 }
 
 case "${1:-all}" in
+    --json)     cmd_json ;;
     ""|all)     cmd_all ;;
     temp)      cmd_temp ;;
     fans)      cmd_fans ;;
