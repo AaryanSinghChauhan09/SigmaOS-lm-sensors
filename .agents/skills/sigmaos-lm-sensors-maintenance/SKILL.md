@@ -1,6 +1,6 @@
 ---
 name: sigmaos-lm-sensors-maintenance
-description: Maintain SigmaOS-lm-sensors (sigmaos): lm-sensors wrapper — temps/fans/volts per chip, hottest-first.
+description: "Maintain SigmaOS-lm-sensors (sigmaos): lm-sensors wrapper — temps/fans/volts per chip, hottest-first."
 ---
 
 # SigmaOS-lm-sensors Maintenance & Parity Skill
