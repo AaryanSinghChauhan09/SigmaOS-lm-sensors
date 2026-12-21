@@ -4,7 +4,7 @@ lm-sensors wrapper — temps/fans/volts per chip, hottest-first.
 
 ## Overview
 
-`SigmaOS-lm-sensors` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-lm-sensors` — lm-sensors wrapper — temps/fans/volts per chip, hottest-first. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
