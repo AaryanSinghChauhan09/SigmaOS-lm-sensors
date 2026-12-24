@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-lm-sensors (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-lm-sensors (sigmaos, Shell).
 ---
 
 # SigmaOS-lm-sensors — Debian & Linux Mint Parity Skill
